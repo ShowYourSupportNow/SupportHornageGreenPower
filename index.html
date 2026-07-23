@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support Hornage Green Power</title>
+<style>
+  :root{
+    --green:#184d2b;
+    --green-mid:#2f7d47;
+    --green-light:#eaf3ec;
+    --ink:#1a231c;
+    --muted:#5c6b60;
+    --line:#dbe6dd;
+    --cream:#f7f5ef;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+  img{max-width:100%;display:block}
+
+  .topbar{background:var(--green);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:16px 28px;flex-wrap:wrap;gap:6px}
+  .topbar .brand{font-weight:700;letter-spacing:.06em;font-size:1.05rem;text-transform:uppercase}
+  .topbar .ref{font-size:.78rem;opacity:.85;letter-spacing:.04em}
+
+  .hero{position:relative;min-height:80vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;
+    background-image:linear-gradient(rgba(20,45,25,.5),rgba(20,45,25,.55)),url('harvest.png');
+    background-size:cover;background-position:center}
+  .hero-inner{padding:24px}
+  .hero-inner h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.15;font-weight:800;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+  .hero-inner h1 span{display:block}
+  .hero-inner h1 .last{color:#d6ecda}
+
+  .band{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+  .band .media{min-height:380px;background-size:cover;background-position:center}
+  .band .copy{padding:56px 52px;display:flex;flex-direction:column;justify-content:center}
+  .band .copy h2{font-size:1.7rem;color:var(--green);margin-bottom:16px}
+  .band .copy p{margin-bottom:14px;color:#37423a}
+  .band .copy .cue{font-weight:700;color:var(--ink);margin-top:6px}
+  .band.reverse .media{order:2}
+  .band.reverse .copy{order:1}
+
+  .btn-support{display:inline-block;margin-top:20px;background:var(--green-mid);color:#fff;text-decoration:none;align-self:flex-start;
+    padding:13px 30px;border-radius:6px;font-weight:700;letter-spacing:.03em;border:none;cursor:pointer;font-size:1rem;transition:background .15s}
+  .btn-support:hover{background:var(--green)}
+
+  .cta{background:var(--cream);padding:64px 24px}
+  .cta-inner{max-width:760px;margin:0 auto}
+  .cta h2{font-size:2rem;color:var(--green);text-align:center;margin-bottom:18px}
+  .cta .lead{text-align:center;font-size:1.08rem;margin-bottom:14px}
+  .cta .lead strong{color:var(--green)}
+  .ticks{list-style:none;margin:28px 0 8px;padding:0}
+  .ticks li{position:relative;padding:12px 0 12px 44px;border-bottom:1px solid var(--line);font-weight:600;line-height:1.5}
+  .ticks li:before{content:"\2713";position:absolute;left:6px;top:12px;width:26px;height:26px;background:var(--green-mid);color:#fff;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;font-size:.85rem}
+
+  .formcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 28px;margin-top:36px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+  .formcard h3{color:var(--green);font-size:1.3rem;margin-bottom:8px}
+  .note{background:var(--green-light);border-left:4px solid var(--green-mid);padding:12px 15px;border-radius:8px;font-size:.9rem;margin:14px 0}
+  label{display:block;font-weight:700;margin:16px 0 6px}
+  .req{color:#b23b2e}
+  input,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:8px;font-size:1rem;font-family:inherit;background:#fdfffd}
+  textarea{min-height:210px;resize:vertical;line-height:1.5}
+  input:focus,textarea:focus{outline:none;border-color:var(--green-mid);box-shadow:0 0 0 3px var(--green-light)}
+  .muted{color:var(--muted);font-size:.9rem}
+  .btn{display:inline-block;background:var(--green-mid);color:#fff;border:none;padding:14px 26px;border-radius:8px;font-size:1.02rem;font-weight:700;cursor:pointer;margin-top:20px;transition:background .15s}
+  .btn:hover{background:var(--green)}
+  .btn.secondary{background:#fff;color:var(--green);border:2px solid var(--green-mid);margin-left:10px}
+
+  .contact{text-align:center;padding:40px 24px;font-size:.95rem}
+  footer{background:var(--green);color:#dfeede;text-align:center;padding:26px 20px;font-size:.82rem}
+
+  @media(max-width:760px){
+    .band{grid-template-columns:1fr}
+    .band.reverse .media{order:0}
+    .band.reverse .copy{order:0}
+    .band .copy{padding:38px 26px}
+    .band .media{min-height:240px}
+    .btn.secondary{margin-left:0;margin-top:10px;display:block;width:100%}
+    .btn{width:100%}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span class="brand">Hornage Green Power</span>
+  <span class="ref">Application CM/0022/22 &middot; Buckinghamshire Council</span>
+</div>
+
+<section class="hero">
+  <div class="hero-inner">
+    <h1>
+      <span>Keep Fields for Farming</span>
+      <span class="last">Support Hornage Green Power</span>
+    </h1>
+  </div>
+</section>
+
+<section class="band">
+  <div class="media" style="background-image:url('harvest.png')"></div>
+  <div class="copy">
+    <h2>Local farms are at risk</h2>
+    <p>Spiralling fuel and fertiliser costs are pushing our farms to the brink. This means farmers often have no choice but to sell their land and diversify away from farming to survive.</p>
+    <p>Our plans will provide a stable income and natural fertiliser for local farmers, so they can keep their fields for farming and protect the character of our countryside.</p>
+    <a href="#support" class="btn-support">Support now</a>
+  </div>
+</section>
+
+<section class="band reverse">
+  <div class="media" style="background-image:url('countryside.png')"></div>
+  <div class="copy">
+    <h2>Renewable energy</h2>
+    <p>We&rsquo;re asking you to support our proposals for Hornage Green Power, a plan for a local renewable bioenergy plant, located near Long Crendon and Oakley.</p>
+    <a href="#support" class="btn-support">Support now</a>
+  </div>
+</section>
+
+<section class="cta" id="support">
+  <div class="cta-inner">
+    <h2>Support Hornage Green Power</h2>
+    <p class="lead">Hornage Green Power is good news for the environment and the local rural economy, but <strong>we need your help.</strong></p>
+    <p class="lead">A planning application has been submitted, and local people telling Buckinghamshire Council the plans should be approved makes a real difference. It only takes two minutes.</p>
+
+    <p style="margin-top:24px;font-weight:700">We&rsquo;re proud of our plans for Hornage Green Power because they&rsquo;ll:</p>
+    <ul class="ticks">
+      <li>Provide income and fertiliser for local farmers to keep fields for farming and protect the character of the countryside</li>
+      <li>Help decarbonise our energy, transport and farming industries</li>
+      <li>Generate enough renewable gas to heat the equivalent of 9,501 households &mdash; the equivalent number of homes in Thame and Haddenham combined</li>
+      <li>Reduce our reliance on imported fossil-derived gas from unstable parts of the world, keep energy prices stable and maintain our industrial competitiveness</li>
+    </ul>
+
+    <div class="formcard">
+      <h3>Add your support</h3>
+      <p>Fill in your details, personalise the message if you'd like, then press the button to open a pre-filled email in your own email app. You just review and send.</p>
+
+      <div class="note"><strong>Please make it your own.</strong> Councils give less weight to identical, templated letters &mdash; editing the message in your own words makes your support count for more.</div>
+
+      <label>Your full name <span class="req">*</span></label>
+      <input id="name" type="text" placeholder="e.g. Jane Smith" oninput="rebuild()">
+
+      <label>Your postal address <span class="req">*</span></label>
+      <input id="address" type="text" placeholder="e.g. 12 Example Lane, Aylesbury, HP20 0AA" oninput="rebuild()">
+      <p class="muted">A name and postal address are required for your comment to be accepted.</p>
+
+      <label>Your message <span class="muted">(edit freely)</span></label>
+      <textarea id="letter"></textarea>
+
+      <button class="btn" onclick="sendEmail()">Open my email to send</button>
+      <button class="btn secondary" onclick="copyLetter()">Copy the letter</button>
+      <p class="muted" id="status" style="margin-top:12px"></p>
+
+      <p class="muted" style="margin-top:18px;border-top:1px solid var(--line);padding-top:14px">
+        <strong>Data protection:</strong> This information is being collected by Quatro PR on behalf of Acorn Bioenergy. Your email will be sent to Buckinghamshire Council in support of application CM/0022/22. If you have any questions, please contact <a href="mailto:info@acornbioenergy.com">info@acornbioenergy.com</a>.
+      </p>
+    </div>
+  </div>
+</section>
+
+<div class="contact">
+  <strong>Contact us:</strong> If you have any questions please get in touch at <a href="mailto:info@acornbioenergy.com">info@acornbioenergy.com</a>.
+</div>
+
+<footer>
+  Promoted by [NAME] on behalf of [CLIENT]. &middot; Application reference CM/0022/22
+</footer>
+
+<script>
+  const EMAIL = "planning.comments@buckinghamshire.gov.uk";
+  const SUBJECT = "Support for Hornage Green Power \u2013 CM/0022/22";
+
+  function template(name, address){
+    return `Dear Committee,
+
+I am writing in support of planning application CM/0022/22 for the anaerobic digestion plant at Hornage because it is good for the rural economy and will keep fields for farming. The plant takes in organic materials from farms in the surrounding area and returns natural digestate fertiliser \u2014 cutting dependence on costly imported alternatives at a time when input costs have hit farming hard. That circular relationship is good for the local economy and protects the character of the countryside by allowing farmers to keep their fields in use.
+
+The energy case is just as strong. This plant will produce biomethane, reduce dependence on foreign gas, and sequester CO2 \u2014 addressing a commercial shortage that forces Britain to import more than half its supply. That is a concrete, local contribution to net zero, not a distant aspiration.
+
+The location is simply right for this kind of facility. Direct connection to the gas grid and close enough to the farms it will work with to keep tanker movements off local roads to a minimum.
+
+I urge the committee to approve this application.
+
+Kind regards,
+${name || "[Your full name]"}
+${address || "[Your postal address]"}`;
+  }
+
+  let edited = false;
+  const letterEl = document.getElementById("letter");
+  letterEl.value = template("", "");
+  letterEl.addEventListener("input", () => { edited = true; });
+
+  function rebuild(){
+    if(edited) return;
+    letterEl.value = template(
+      document.getElementById("name").value.trim(),
+      document.getElementById("address").value.trim()
+    );
+  }
+
+  function validate(){
+    const name = document.getElementById("name").value.trim();
+    const address = document.getElementById("address").value.trim();
+    if(!name || !address){
+      document.getElementById("status").textContent = "Please add your name and postal address first.";
+      return false;
+    }
+    return true;
+  }
+
+  function sendEmail(){
+    if(!validate()) return;
+    const url = "mailto:" + EMAIL +
+      "?subject=" + encodeURIComponent(SUBJECT) +
+      "&body=" + encodeURIComponent(letterEl.value);
+    window.location.href = url;
+    document.getElementById("status").textContent = "Your email app should now be opening \u2014 please review and press send.";
+  }
+
+  function copyLetter(){
+    if(!validate()) return;
+    navigator.clipboard.writeText(letterEl.value).then(() => {
+      document.getElementById("status").textContent = "Letter copied. Paste it into an email to " + EMAIL + " with subject: " + SUBJECT;
+    });
+  }
+</script>
+
+</body>
+</html>
